@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1a2b3c4d-1234-5678-9abc-def012345678",
+    "title": "Comprar alimentos",
+    "description": "Comprar carne, verduras y pan para la semana, ademas para el aseo",
+    "status": "completada",
+    "priority": "alta",
+    "createdAt": "2025-08-28T18:00:00.000Z"
+  },
+  {
+    "id": "14bfbb21-8773-4e0d-afa2-214d7def25ea",
+    "title": "Estudiar",
+    "description": "Estudiar al menos 1 hora",
+    "status": "completada",
+    "priority": "alta",
+    "createdAt": "2025-08-29T03:17:15.542Z"
+  },
+  {
+    "id": "3f4bb533-0f40-430b-80fa-13edec5b7f50",
+    "title": "Cocinar",
+    "description": "Cocinar carne, arroz y hacer la ezalada y hacer la chicha",
+    "status": "pendiente",
+    "priority": "alta",
+    "createdAt": "2025-08-29T03:29:26.586Z"
+  },
+  {
+    "id": "45319765-b62d-4290-996f-d848e127bfb1",
+    "title": "Lavar",
+    "description": "Lavar La ropa",
+    "status": "pendiente",
+    "priority": "alta",
+    "createdAt": "2025-08-29T12:11:59.373Z"
+  },
+  {
+    "id": "2b3c4d5e-2345-6789-abcd-ef0123456789",
+    "title": "Hacer ejercicio",
+    "description": "Sesión de gimnasio de 1 hora",
+    "status": "en progreso",
+    "priority": "media",
+    "createdAt": "2025-08-27T10:30:00.000Z"
+  },
+  {
+    "id": "cfc3938a-0032-4aa9-9c6a-a8b36219fafc",
+    "title": "Estudiar NodeJs",
+    "description": "Estudiar al menos 1 hora",
+    "status": "en progreso",
+    "priority": "media",
+    "createdAt": "2025-08-29T01:19:26.880Z"
+  },
+  {
+    "id": "002e7d1e-c7cb-4d1a-8a02-499801e37b03",
+    "title": "Estudiar NodeJs",
+    "description": "Estudiar al menos 1 hora",
+    "status": "en progreso",
+    "priority": "media",
+    "createdAt": "2025-08-29T01:35:25.434Z"
+  },
+  {
+    "id": "3c4d5e6f-3456-789a-bcde-f01234567890",
+    "title": "Leer un libro",
+    "description": "Terminar el capítulo 5 del libro de desarrollo personal",
+    "status": "completada",
+    "priority": "baja",
+    "createdAt": "2025-08-25T20:45:00.000Z"
+  }
+]
